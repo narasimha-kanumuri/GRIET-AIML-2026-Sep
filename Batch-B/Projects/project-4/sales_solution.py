@@ -45,6 +45,8 @@ def ensure_data(roll, base):
                               store[0],product[0],r.randint(1,5)])
     r.shuffle(sales)
     write_csv(dest,'sales.csv',['sale_id','sale_date','store_id','product_id','units'],sales)
+
+    #IPL
     teams = ['Falcons','Titans','Royals','Strikers']
     players = [(f'PL{i+1:02}',f'Player {i+1:02}',teams[i//3]) for i in range(12)]
     write_csv(dest,'ipl_players.csv',['player_id','player_name','team'],players)
@@ -52,6 +54,8 @@ def ensure_data(roll, base):
     innings = [[f'M{j+1:02}',p[0],r.randint(0,90)] for j in range(3) for p in players]
     r.shuffle(innings)
     write_csv(dest,'ipl_innings.csv',['match_id','player_id','runs'],innings)
+
+    #Doc
     fees = rng_for(roll,'opd_fees')
     doctors = [('D01','General',fees.randrange(250,360,10)),
                ('D02','General',fees.randrange(300,420,10)),
@@ -70,37 +74,49 @@ def ensure_data(roll, base):
 
 def main(roll='42', base=Path('data')):
     folder = ensure_data(roll, base)
+
     sales = pd.read_csv(folder / 'sales.csv')
     products = pd.read_csv(folder / 'products.csv')
     stores = pd.read_csv(folder / 'stores.csv')
+
     assert (len(sales),len(products),len(stores)) == (48,6,4)
-    assert sales['sale_id'].is_unique
+    assert sales['sale_id'].is_unique, " Hi "
     assert products['product_id'].is_unique and stores['store_id'].is_unique
+
     print('M01 sources: sales=48, products=6, stores=4; sale IDs unique')
 
     # M02 best prior approach: filter units per product; multiply by its one price.
+
     prior_rows = []
     for _, product in products.iterrows():
         units = int(sales.loc[sales['product_id'] == product['product_id'], 'units'].sum())
         prior_rows.append((product['product_id'], units, units * int(product['unit_price'])))
+
     prior = pd.DataFrame(prior_rows,columns=['product_id','units','revenue'])
     assert int(prior['units'].sum()) == int(sales['units'].sum())
+
     print('M02 old-tool product revenues:', prior.sort_values('product_id')['revenue'].tolist())
     print('M02 old-tool grand INR:', int(prior['revenue'].sum()))
 
     # M03: retain sale events and attach exactly one product and store record each.
     with_product = sales.merge(products,on='product_id',how='left',
                                validate='many_to_one',indicator=True)
+    
     assert len(with_product) == len(sales) and (with_product['_merge'] == 'both').all()
+    
     with_product = with_product.drop(columns=['_merge'])
     enriched = with_product.merge(stores,on='store_id',how='left',
                                   validate='many_to_one',indicator=True)
+    
     assert len(enriched) == len(sales) and enriched['sale_id'].is_unique
     assert (enriched['_merge'] == 'both').all()
+
     enriched = enriched.drop(columns=['_merge'])
     enriched['revenue'] = enriched['units'] * enriched['unit_price']
+
     assert enriched['revenue'].notna().all()
     assert int(enriched['revenue'].sum()) == int(prior['revenue'].sum())
+
     print('M03 joined rows / IDs / INR:',len(enriched),enriched['sale_id'].nunique(),
           int(enriched['revenue'].sum()))
 
@@ -118,13 +134,17 @@ def main(roll='42', base=Path('data')):
     grouped = (enriched.groupby(['region','category'],as_index=False)
                .agg(units=('units','sum'),revenue=('revenue','sum'))
                .sort_values(['region','category']).reset_index(drop=True))
+    
     assert len(grouped) == 12
     assert int(grouped['units'].sum()) == int(sales['units'].sum())
     assert int(grouped['revenue'].sum()) == int(enriched['revenue'].sum())
+
     ranked = (grouped.sort_values(['region','revenue','category'],
                                   ascending=[True,False,True])
               .drop_duplicates('region').sort_values('region'))
+    
     assert len(ranked) == 4
+
     print('M04 East categories:',grouped.loc[grouped['region']=='East',
                                            ['category','revenue']].values.tolist())
     print('M04 East winner:',ranked.loc[ranked['region']=='East','category'].iloc[0])
@@ -133,8 +153,10 @@ def main(roll='42', base=Path('data')):
     pivot = (enriched.pivot_table(index='region',columns='category',
                                   values='revenue',aggfunc='sum',fill_value=0)
              .sort_index().sort_index(axis=1))
+    
     assert pivot.shape == (4,3)
     assert int(pivot.to_numpy().sum()) == int(enriched['revenue'].sum())
+
     region_totals = pivot.sum(axis=1)
     fig, ax = plt.subplots(figsize=(7,4))
     region_totals.plot.bar(ax=ax,color='#2979b9')
@@ -143,7 +165,9 @@ def main(roll='42', base=Path('data')):
     target = folder / 'd04_revenue_by_region.png'
     fig.savefig(target,dpi=130)
     plt.close(fig)
+
     assert target.stat().st_size > 1000
+
     print('M05 region totals INR:',region_totals.to_dict())
     print('M05 pivot total INR:',int(pivot.to_numpy().sum()))
     print('M05 saved:',target)
