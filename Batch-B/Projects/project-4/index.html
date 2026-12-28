@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<meta name="description" content="GRIET AI/ML Day 04: One-hour concept-to-transfer classroom, retail joins, revenue reporting, IPL sprint and OPD reverse homework.">
+<title>GRIET · Day 04 | Join Then Summarise</title>
+<link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to lesson</a>
+<div class="app">
+ <aside class="side" id="sidebar" aria-label="Course navigation">
+  <a class="brand" href="#top"><span class="brand-icon">G<span>·</span></span><span><strong>GRIET</strong><small>AI / ML LAB</small></span></a>
+  <div class="side-meta"><span>COURSE / C1</span><strong>Day 04</strong><span>SALES ANALYSIS</span></div>
+  <div class="side-section">YOUR CLASSROOM</div>
+  <nav class="side-nav" aria-label="Sections"><a href="#project" data-nav="project" class="nav-item"><span>The project</span><span aria-hidden="true">↗</span></a><a href="#m01" data-nav="m01" class="nav-item"><span>01 · Rows & keys</span><span aria-hidden="true">↗</span></a><a href="#m02" data-nav="m02" class="nav-item"><span>02 · The old method</span><span aria-hidden="true">↗</span></a><a href="#m03" data-nav="m03" class="nav-item"><span>03 · Join safely</span><span aria-hidden="true">↗</span></a><a href="#m04" data-nav="m04" class="nav-item"><span>04 · Group & rank</span><span aria-hidden="true">↗</span></a><a href="#m05" data-nav="m05" class="nav-item"><span>05 · Pivot & picture</span><span aria-hidden="true">↗</span></a><a href="#sprint" data-nav="sprint" class="nav-item"><span>IPL transfer sprint</span><span aria-hidden="true">↗</span></a><a href="#homework" data-nav="homework" class="nav-item"><span>Exit & OPD homework</span><span aria-hidden="true">↗</span></a><a href="#methods" data-nav="methods" class="nav-item"><span>Method library</span><span aria-hidden="true">↗</span></a></nav>
+  <div class="side-bottom"><div class="progress-header"><span>Lesson trail</span><output id="progress-label">0 / 9</output></div><div class="progress-track"><div id="progress-fill"></div></div><p>Progress saves on this device.</p><button id="reset-progress" class="subtle-btn" type="button">Reset progress</button></div>
+ </aside>
+ <div class="workspace">
+  <header class="topbar"><div class="crumb"><button class="icon-btn mobile-menu" id="menu-btn" type="button" aria-label="Toggle navigation">☰</button><span>GRIET / AI–ML / <b>DAY 04</b></span></div><div class="actions"><span class="live-dot">ONE-HOUR ROUTE</span><button id="font-btn" class="icon-btn" aria-label="Increase reading size" title="Increase reading size">A+</button><button id="projector-btn" class="icon-btn" aria-label="Toggle distraction-free projector mode" title="Projector mode">▣</button></div></header>
+  <main id="main">
+   <div class="hero-wrap"><section class="hero"><div class="hero-tag"><span class="tiny-cube">◈</span> FIELD LAB <span class="line"></span> 04 / 24</div><div class="hero-grid"><div><p class="hero-kicker">ONE-HOUR CONCEPT → TRANSFER</p><h1>One sale.<br>Three tables.<br><em>One trustworthy answer.</em></h1><p class="hero-lead">Turn separate sales, product and store records into revenue you can defend — then transfer the reasoning to cricket and hospital operations.</p><div class="hero-buttons"><a href="#project" class="primary-btn">Start the lesson <span>↗</span></a><a href="#route" class="secondary-btn">See the route ↓</a></div></div><div class="hero-art" aria-label="Three source records connect to a verified revenue answer"><div class="data-node"><span>01 / EVENTS</span><b>sales.csv</b><small>48 receipt rows</small></div><div class="data-node"><span>02 / LOOKUP</span><b>products.csv</b><small>6 product cards</small></div><div class="data-node"><span>03 / LOOKUP</span><b>stores.csv</b><small>4 store cards</small></div><div class="wire"></div><div class="result-node"><span>JOIN • VALIDATE • GROUP</span><strong>₹ 21,180</strong><small>Verified roll-42 demo only</small></div></div></div><div class="hero-foot"><span>GRIET AI/ML · Cluster C1 · Room 3</span><span>Day 04 source v1.0 <b>•</b> planned 60-min route</span></div></section>
+   <div class="status-strip"><span class="strip-icon">ⓘ</span><p><strong>Teaching pilot — not yet classroom certified.</strong> The 60-minute sequence is a proposed route; timed novice rehearsal and independent review are pending. Figures are synthetic and roll-specific.</p></div></div>
+   <div class="content-wrap">
+    <div class="view-tabs" role="tablist" aria-label="Learning access"><button role="tab" aria-selected="true" aria-controls="tab-open" id="tab-btn-open" data-tab="open">01 <span>Learn</span> <small>Always open</small></button><button role="tab" aria-selected="false" aria-controls="tab-class" id="tab-btn-class" data-tab="class">02 <span>Class code</span> <small>Teacher unlock</small></button><button role="tab" aria-selected="false" aria-controls="tab-sprint" id="tab-btn-sprint" data-tab="sprint">03 <span>IPL solution</span> <small>After attempt</small></button></div>
+    <div id="tab-open" class="tab-pane" role="tabpanel" aria-labelledby="tab-btn-open"><section class="overview" id="route"><div class="section-eyebrow">THE JOURNEY <span>•</span> 60 MINUTES PLANNED</div><div class="intro-row"><h2>Today's flight plan.</h2><div class="timer-block"><span>Class timer</span><strong id="timer">60:00</strong><div><button id="timer-toggle" type="button">Start</button><button id="timer-reset" type="button">Reset</button></div></div></div><p>Follow the evidence, not just the code. Every new table must explain what one row means and how you know no records were lost.</p><div class="route"><a class="route-step" href="#m01"><span class="route-time">00–05</span><span class="route-number">M01</span><strong>Keys & row identity</strong></a><a class="route-step" href="#m02"><span class="route-time">05–14</span><span class="route-number">M02</span><strong>Old method & paper pain</strong></a><a class="route-step" href="#m03"><span class="route-time">14–30</span><span class="route-number">M03</span><strong>Validated joins</strong></a><a class="route-step" href="#m04"><span class="route-time">30–38</span><span class="route-number">M04</span><strong>Groups & ranking</strong></a><a class="route-step" href="#m05"><span class="route-time">38–43</span><span class="route-number">M05</span><strong>Pivot & chart</strong></a><a class="route-step" href="#sprint"><span class="route-time">43–54</span><span class="route-number">IPL</span><strong>Independent transfer</strong></a><a class="route-step" href="#homework"><span class="route-time">54–60</span><span class="route-number">EXIT</span><strong>Diagnose & transfer</strong></a></div></section>
+     <section class="visual-proof" aria-label="Business problem"><div><div class="section-eyebrow">THE QUESTION</div><h2>Where did the rupees come from?</h2><p>Receipts know quantities. Products know prices and categories. Stores know regions. Connect each event to exactly one of each lookup, then total by region and category.</p></div><div class="visual-grid"><div class="visual-cell"><span>RECEIPT</span><b>A1</b><small>4 units · P01 · S03</small></div><span class="plus">+</span><div class="visual-cell"><span>PRODUCT</span><b>P01</b><small>Essentials · ₹90/unit</small></div><span class="plus">+</span><div class="visual-cell"><span>STORE</span><b>S03</b><small>East</small></div><div class="visual-answer">A1 → East / Essentials <b>₹360</b></div></div><small class="note">Illustrative hand trace, not a dataset row or price.</small></section>
+     <div class="lesson-stack"><section class="lesson" id="opening" data-section="opening"><div class="lesson-top"><span class="lesson-index">OPENING</span><span class="chip">OPEN · T0</span></div><div class="source-text"><h1>STUDENT_OPEN — T0 · Projector route and student questions (no full solutions)</h1>
+<blockquote>
+<p><strong>Teacher release rule:</strong> This section may be projected openly. It deliberately contains no complete class code, no IPL answer script and no hospital answer. Each module M01–M05 links to a separately unlocked class-code module and one IPL mirror question. Practice on your own roll; roll 42 is only the demonstration oracle.</p>
+</blockquote>
+</div><div class="lesson-end"><button class="done-btn" type="button" data-complete="opening" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section><section class="lesson" id="project" data-section="project"><div class="lesson-top"><span class="lesson-index">PROJECT</span></div><div class="source-text"><h2>What's the Project? (0:00–0:05; M01)</h2>
+<p>A chain of small shops wants to know <strong>how many rupees came from each combination of region and product category</strong>, and which regions earned more. The sales register tells us what was purchased and how many units; a product directory tells us the price and category; a store directory tells us the region. We have <strong>three separate lists</strong>, not a ready-made answer. We will (1) identify what each row means, (2) check yesterday's product-by-product method, (3) attach product and store details to <strong>each individual sale</strong>, (4) add up money in region/category buckets and rank fairly, (5) display a checked grid and chart. Deliverable: a twelve-row revenue table, a four-by-three grid, a labelled regional bar chart and a defensible insight. We know the answer is believable only if no sale is lost or duplicated, no reference is unmatched and all rupee totals reconcile.</p>
+<p><strong>Retell (15 seconds):</strong> What is the manager asking? Which list supplies prices? Which supplies regions? What would make a total suspicious? <strong>Do not name a Python method yet.</strong> The transactions are simulated; these are not real retail revenue figures.</p>
+</div><div class="lesson-end"><button class="done-btn" type="button" data-complete="project" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section><section class="lesson" id="m01" data-section="m01"><div class="lesson-top"><span class="lesson-index">M01</span></div><div class="source-text"><h2>M01 · Rows, keys, labels and trustworthy inputs (0:00–0:05)</h2>
+<p><strong>CORE concept card: relational record identity and many-to-one references.</strong></p>
+<ol>
+<li><strong>Question:</strong> How does sale A043 find the category and region that its sales row does not contain?</li>
+<li><strong>Best prior approach / pain:</strong> Manually inspect two lists per sale; possible for two sales, fragile for 48.</li>
+<li><strong>ELI5 → precise:</strong> A school roll-number list points to one student record. Here <code>sale_id</code> names one <strong>event</strong>, while the <code>product_id</code> and <code>store_id</code> inside a sale <strong>refer</strong> to description rows. A key is a field used for identity or matching; the right-hand lookup must have <strong>at most one matching row per key</strong>, and in our fully matched dataset <strong>exactly one</strong>.</li>
+<li><strong>Hand trace:</strong> sales: <code>A1,P01,S03,4 units</code>; products: <code>P01,Essentials,₹90/unit</code>; stores: <code>S03,East</code>. One enriched <strong>sale event</strong> is <code>A1,East,Essentials,4 units,₹90/unit</code>. This imagined example is <strong>not a dataset price</strong>.</li>
+<li><strong>Why/where else:</strong> Without the relationships the manager's category/region question cannot be answered; later, sports innings reference players and hospital visits reference doctors.</li>
+<li><strong>Choose wisely:</strong> Keep <code>sale_id</code> unique on the event side; allow repeated <code>product_id</code> in sales but demand unique IDs in the products lookup. The <code>store_id</code> rule is analogous.</li>
+<li><strong>Silent failure:</strong> If P01 occurs twice in the products lookup, one sale might become two apparent events; if a store code is missing, the region becomes unknown.</li>
+<li><strong>Predict/check:</strong> The teacher's source has 48 sales, six products, four stores. Prediction: joining extra labels should keep <strong>48 distinct sale IDs</strong>. Check counts, duplicate reference keys and match status, not only the final sum.</li>
+<li><strong>IPL mirror:</strong> What field connects an innings event to the player directory, and which file must contain unique player IDs?</li>
+</ol>
+<p><strong>Data note:</strong> There are seven synthetic CSVs, generated deterministically from a roll token: <code>sales.csv</code> (48 events; columns <code>sale_id,sale_date,store_id,product_id,units</code>), <code>products.csv</code> (6 rows; <code>product_id,product_name,category,unit_price</code>), <code>stores.csv</code> (4 rows; <code>store_id,store_name,region</code>), <code>ipl_players.csv</code> (12), <code>ipl_innings.csv</code> (36), <code>opd_doctors.csv</code> (6), <code>opd_visits.csv</code> (30). Teacher has already prepared these locally for the hour; generating your own roll using the authorised generator is post-class setup, <strong>not hidden teaching</strong>. No network or genuine customer/patient records are required. The complete deterministic generator appears in T1 so an authorised student can reproduce files without a separate ZIP. Python 3, pandas and matplotlib must already be present on the teaching machine; installation is not budgeted.</p>
+<p><strong>Checkpoint:</strong> Point to the source of <code>unit_price</code>, <code>category</code>, <code>region</code>, <code>units</code> and the two shared IDs. <strong>Recovery:</strong> Find the column headers before writing any expression.</p>
+</div><div class="lesson-end"><button class="done-btn" type="button" data-complete="m01" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section><section class="lesson" id="m02" data-section="m02"><div class="lesson-top"><span class="lesson-index">M02</span></div><div class="source-text"><h2>M02 · Yesterday's correct method: product totals and money units (0:05–0:14)</h2>
+<p><strong>CORE/RECALL concept card: a sale's rupees = quantity × rupees per unit; filtering before summing.</strong></p>
+<ol>
+<li><strong>Question:</strong> Before asking for region/category totals, can we find total revenue for each product?</li>
+<li><strong>Existing approach:</strong> For each of six products, filter sales for that product ID, sum its units, take its one listed price and multiply. This approach is valid at small scale.</li>
+<li><strong>ELI5 → precise:</strong> Four packets at ₹90 each contribute ₹360, not ₹94. <code>units</code> is a count and <code>unit_price</code> has units ₹/packet, so the product has units ₹.</li>
+<li><strong>Hand trace:</strong> Imaginary sales of Z: 2 and 3 units, Z costs ₹10/unit → (2 + 3) × 10 = ₹50. The result is <strong>one product summary row</strong>, not an event row.</li>
+<li><strong>Why/where else:</strong> Units reasoning is the simplest detector of fake financial metrics; the IPL transfer instead sums runs, not rupees.</li>
+<li><strong>Decision:</strong> Filter one product at a time when the key is known and the lookup is tiny; this does not solve store-by-region breakdown after the sale-to-store detail has been discarded.</li>
+<li><strong>Failure:</strong> Counting sales rows measures transactions rather than rupees; adding price and units mixes incompatible units; a wrong filter ID may quietly print a plausible mislabeled number.</li>
+<li><strong>Predict/check:</strong> Teacher roll 42: six product revenues ₹1,320, ₹1,620, ₹2,880, ₹3,840, ₹5,520, ₹6,000; total ₹21,180. Sum of per-product units must equal sum of all sale units. Your roll will vary.</li>
+<li><strong>IPL mirror:</strong> To find a player's total score across matches, which numeric column would you sum, and would you sum before or after selecting a team winner?</li>
+</ol>
+<p><strong>Pain before syntax (M02→M03, paper only):</strong> A manager now asks &quot;revenue for <strong>each region × category</strong>.&quot; The product summary lacks the <code>store_id</code> for individual sales. Do not pretend the old method is forbidden; it could be expanded into fragile repeated lookups. Sketch sales → product directory → store directory. With one imaginary sale of 4 units × ₹90, place ₹360 in exactly one East/category cell. Predict (a) a missing store ID, (b) two product lookup rows for the same ID. <strong>Say aloud:</strong> “I want to connect each sale to exactly one product and one store, then summarise it without losing or multiplying rows.” This is the shortened, paper-only STEP_04 gate; code begins only after the explanation.</p>
+<p><strong>Checkpoint:</strong> State why product totals cannot be re-labelled as region totals. <strong>Recovery:</strong> Track one original <code>sale_id</code> and its <code>store_id</code> instead of staring at a large output.</p>
+</div><div class="lesson-end"><button class="done-btn" type="button" data-complete="m02" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section><section class="lesson" id="m03" data-section="m03"><div class="lesson-top"><span class="lesson-index">M03</span></div><div class="source-text"><h2>M03 · Join Then Summarise: attach safely (0:14–0:30)</h2>
+<p><strong>CORE concept card: one validated many-to-one left join per lookup, then row-level revenue.</strong></p>
+<ol>
+<li><strong>Question:</strong> How can every sale obtain its category, price and region without extra or missing sales?</li>
+<li><strong>Previous wall:</strong> Manual multi-table lookup can work, but adds repeated logic and easily loses track of whether a sale matched one or several descriptions.</li>
+<li><strong>ELI5 → precise:</strong> Give each receipt <strong>one correct product card</strong> and <strong>one correct shop card</strong>. A <em>left merge</em> keeps every left receipt, even when the right card is missing; <code>validate='many_to_one'</code> rejects non-unique matching keys in the right lookup; an indicator distinguishes matched and unmatched receipts.</li>
+<li><strong>Hand trace:</strong> two sales <code>A1:P01</code> and <code>A2:P01</code>; lookup has one P01 → output has exactly two rows. Duplicate P01 in lookup → four rows (a <strong>fan-out</strong>). No matching P01 → still two left rows but category/price is missing (not a valid revenue answer).</li>
+<li><strong>Why/where else:</strong> Critical when raw events and reference descriptions live in separate tables; identical rule governs IPL innings→players and OPD visits→doctors.</li>
+<li><strong>Choose:</strong> Start from sales, connect products on <code>product_id</code>, then stores on <code>store_id</code>; use <code>how='left'</code> <strong>plus</strong> <code>validate='many_to_one'</code> <strong>plus</strong> match checks, not only a bare merge or row count. An inner join alone might silently remove events.</li>
+<li><strong>Silent failure:</strong> Duplicate lookup ID inflates rows and revenue; an unmatched code in a left join creates missing labels/price; an inner join quietly discards it. A grand total alone can hide compensating errors.</li>
+<li><strong>Predict/check:</strong> Real teacher roll 42: 48 input sales → 48 unique enriched sale IDs → ₹21,180; temporary 49th sale with unknown store S99 yields <strong>48 rows with inner</strong>, <strong>49 with left</strong>, one <code>left_only</code>. The unmatched probe is <strong>not</strong> included in business results.</li>
+<li><strong>IPL mirror:</strong> If a fabricated player code has no player row, should the innings silently vanish? Which three distinct protections do you want?</li>
+</ol>
+<p><strong>Analyst reasoning:</strong> Event grain remains one sale after enrichment. A product lookup is <strong>not</strong> a sale. Only then calculate <code>revenue = units × unit_price</code>, and stop rather than invent prices for missing matches. <strong>Checkpoint:</strong> State 48 / 48 / ₹21,180 for the demo and explain each number's role. <strong>Recovery:</strong> Inspect key spelling/type, lookup uniqueness, <code>left_only</code> status, row count and <code>sale_id</code> uniqueness before changing arithmetic.</p>
+</div><div class="lesson-end"><button class="done-btn" type="button" data-complete="m03" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section><section class="lesson" id="m04" data-section="m04"><div class="lesson-top"><span class="lesson-index">M04</span></div><div class="source-text"><h2>M04 · Sorting Counter: groups, sums and fair winners (0:30–0:38)</h2>
+<p><strong>CORE concept card: aggregate events into region/category buckets, then rank the aggregated measure.</strong></p>
+<ol>
+<li><strong>Question:</strong> What does one row mean when the manager wants one answer per region × category?</li>
+<li><strong>Previous wall:</strong> The enriched 48-sale table is too detailed; filtering each of twelve buckets manually repeats logic.</li>
+<li><strong>ELI5 → precise:</strong> Put each receipt into the bucket named by its region and category; add money <strong>inside</strong> each bucket. <code>groupby</code> defines groups, <code>agg</code> states which measurements to calculate, and sorting orders completed group totals.</li>
+<li><strong>Hand trace:</strong> East/Snacks receipts ₹120 and ₹360 → one East/Snacks row with ₹480. East/Home ₹200 remains in another bucket. Sorting individual receipts cannot tell you which <strong>category total</strong> wins.</li>
+<li><strong>Why/elsewhere:</strong> A summary row is <strong>a bucket</strong>, not a sale; for IPL the analogous bucket is all innings for one player.</li>
+<li><strong>Choose:</strong> Group by both fields; sum <code>units</code> and <code>revenue</code> separately. For &quot;largest&quot;, sort rupees descending <strong>within each region</strong> and use category alphabetically for exact ties.</li>
+<li><strong>Silent failure:</strong> <code>count</code> returns number of events, not ₹; grouping only region erases categories; ascending order chooses the smallest result.</li>
+<li><strong>Predict/check:</strong> Demo data has four regions × three categories = <strong>12 filled cells</strong>. For East, Essentials ₹900; Home ₹2,460; Snacks ₹1,720, so Home leads there. Summing all groups must reproduce the transaction rupees and units.</li>
+<li><strong>IPL mirror:</strong> How many per-player totals precede four team winners? Why is a player's best single match not necessarily their best total?</li>
+</ol>
+<p><strong>Checkpoint:</strong> Say the meaning of one result row and why the ranking uses <code>revenue</code>, not transaction count. <strong>Recovery:</strong> Manually sum two receipts for the same pair, then compare with the group result.</p>
+</div><div class="lesson-end"><button class="done-btn" type="button" data-complete="m04" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section><section class="lesson" id="m05" data-section="m05"><div class="lesson-top"><span class="lesson-index">M05</span></div><div class="source-text"><h2>M05 · Picture of the Answer: pivot, chart, evidence (0:38–0:43)</h2>
+<p><strong>CORE/SUPPORT concept card: a pivot reshapes checked group totals; a bar chart makes one comparison visible.</strong></p>
+<ol>
+<li><strong>Question:</strong> What makes a regional comparison readable to a manager?</li>
+<li><strong>Previous approach:</strong> The twelve-row summary is mathematically usable but harder to scan than a grid and a chart.</li>
+<li><strong>ELI5 → precise:</strong> A pivot is a labelled cubbyhole grid: regions are rows, categories are columns, each cell holds the <strong>sum of rupees</strong> from its receipts. A bar chart then uses one checked total per region.</li>
+<li><strong>Hand trace:</strong> East/Home ₹200 and East/Snacks ₹480 become two cells on the East row; its bar is ₹680. Chart height measures money, not number of transactions.</li>
+<li><strong>Why/elsewhere:</strong> Helpful for comparisons across categories; a similar visual may display team totals if warranted, but the IPL sprint asks for a winner table, not a chart.</li>
+<li><strong>Choose:</strong> <code>pivot_table(..., aggfunc='sum', fill_value=0)</code> for known fully validated data; label x-axis Region and y-axis Revenue (INR).</li>
+<li><strong>Silent failure:</strong> A pretty bar chart cannot repair a bad join; substituting zero for an unknown unmatched price conceals data quality. Verify matches <strong>before</strong> allowing zero to mean an empty bucket.</li>
+<li><strong>Predict/check:</strong> Demo regional revenues: East ₹5,080; North ₹5,450; South ₹4,460; West ₹6,190. All bars/pivot cells sum to <strong>₹21,180</strong>; save <code>d04_revenue_by_region.png</code>.</li>
+<li><strong>IPL mirror:</strong> What test should run before you present a one-row-per-team result as a reliable report?</li>
+</ol>
+<p><strong>Four-sentence insight frame:</strong> Manager's question → relationship/aggregation method → one exact roll-specific finding → conservation/match proof. The above teacher-demo values are not assertions about real shops.</p>
+<figure class="chart-demo"><img src="assets/roll42_revenue_by_region.png" loading="lazy" alt="Demo roll 42 bar chart, East ₹5,080, North ₹5,450, South ₹4,460, West ₹6,190; revenue in INR."><figcaption>Verified synthetic roll-42 regional revenue chart · source program output, not a prediction for other rolls.</figcaption></figure></div><div class="lesson-end"><button class="done-btn" type="button" data-complete="m05" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section><section class="lesson" id="sprint" data-section="sprint"><div class="lesson-top"><span class="lesson-index">SPRINT</span></div><div class="source-text"><h2>Demonstrate → Mirror → Release: IPL independent sprint (0:43–0:54)</h2>
+<p><strong>Sprint contract:</strong> In fictional IPL-style tables, each <code>ipl_innings.csv</code> row is one player's score in one match; <code>ipl_players.csv</code> supplies each player's name and team. Produce <strong>one highest total run-scorer per team</strong> across three matches: exact columns <code>team,player_id,player_name,total_runs</code>, four team rows alphabetically, ties resolved by <strong>ascending player_id</strong> after highest total runs. There are 36 innings rows, 12 lookup players, four teams. Verify unique lookup IDs, no missing players, 36 preserved events and that all 12 player totals reconcile to all innings runs <strong>before</strong> selecting four winners. <em>Winner totals alone should not equal the grand total of all innings.</em> Use your own roll, not memorised demo winners.</p>
+<p><strong>Independent work:</strong> 43–45 explain row grain and design; 45–50 implement unaided; 50–54 test and use hints <strong>only after an attempt</strong>. Mirror prompts from M01–M05 were about keys, loss, sums, ordering and checks—not the complete IPL program.</p>
+<p><strong>Graduated hints (teacher reveals in order):</strong> H1 conceptual: trace an innings → one player → many innings per player → one winner per team. H2 operation/output: validate the player match; produce a per-player sum table before sorting on team, descending runs and ascending ID. H3 partial scaffold, not a complete solution: <code>joined = innings.merge(players, on='player_id', how='left', validate='many_to_one', indicator=True)</code>; next define the per-player grouped totals yourself and test them before selecting winners.</p>
+<p><strong>New-case defence:</strong> Player A scores 20 + 30; B scores 45 + 0. Who wins on total? How would a descending sort error look? The fictional roll-42 demo winners are revealed only after the independent attempt via separate T2, not in this open section.</p>
+</div><div class="lesson-end"><button class="done-btn" type="button" data-complete="sprint" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section><section class="lesson" id="homework" data-section="homework"><div class="lesson-top"><span class="lesson-index">HOMEWORK</span></div><div class="source-text"><h2>Diagnosis and homework assignment (0:54–1:00)</h2>
+<p><strong>54–58: fault diagnosis and defence.</strong> Explain aloud the correction for one of these: wrong <code>product_id</code> filter (plausible number under a wrong label), duplicate product reference (fan-out), <code>count</code> instead of money, ascending “highest”, or adding quantity to price. Explain why checking a chart's appearance is insufficient. Teacher holds exact bug outcomes privately.</p>
+<p><strong>58–60: individual exit and homework briefing.</strong> Exit questions: (1) what does one sales row mean versus one region/category row? (2) why both unique-lookup validation and match indicator? (3) which happens first—per-player total or team winner? (4) which equality protects the business result? Answers are teacher-private.</p>
+<p><strong>Hospital OPD reverse homework — separate domain and reverse design (outside class):</strong> An administrator wants exact output fields <code>department,visits,fee_total,minutes</code>, one row per department, sorted alphabetically. Given <code>opd_visits.csv</code> (30 visit events with <code>visit_id,doctor_id,visit_date,duration_minutes</code>) and <code>opd_doctors.csv</code> (six descriptions with <code>doctor_id,department,fee_rupees</code>), begin with the <strong>desired output</strong> and draw arrows back to inputs; state the one-to-many relationship and an English five-step plan. Then write <code>opd_analysis.py</code>: attach <strong>exactly one doctor per visit</strong>, count visit IDs, sum <strong>one doctor fee per visit</strong>, sum visit durations, and output exactly three departments. Export <code>opd_department_summary.csv</code>. Add <code>CHECKS.md</code> with 30 preserved unique visit IDs, complete doctor matches, 3 department rows, fee and duration reconciliation, and a 3–5 sentence explanation of why each transformation exists. Submit the script, CSV, checks, source-to-output arrow diagram and roll ID. These are simulated administrative entries, not real medical data or clinical advice. <strong>Hint:</strong> A fee for one doctor contributes each time a visit occurs; summing one fee per doctor answers a different question. No homework answer is given in the student tier.</p>
+</div><div class="lesson-end"><button class="done-btn" type="button" data-complete="homework" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section><section class="lesson" id="methods" data-section="methods"><div class="lesson-top"><span class="lesson-index">METHODS</span></div><div class="source-text"><h2>Method sheets — read the operation as a decision, not a memorised spell</h2>
+<p><strong>A. Prerequisite/Revision methods (actual dependency order; previously documented D01–D03, not evidence of individual mastery):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Method / operation</th>
+<th>What</th>
+<th>Why now / exact use</th>
+<th>First-use reminder / prior status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>print</code>, <code>len</code>, <code>list</code>, <code>int</code></td>
+<td>Display, count, enumerate, convert numeric representation</td>
+<td>Inspect row counts and compare integer revenue</td>
+<td>M01 and M02; previously scheduled, learner mastery untested</td>
+</tr>
+<tr>
+<td><code>pd.read_csv(path)</code></td>
+<td>Load comma-separated rows as a table</td>
+<td>Read all seven prepared datasets</td>
+<td>M01; previously documented table work</td>
+</tr>
+<tr>
+<td><code>frame.columns</code>, <code>frame.head()</code>, <code>frame.shape</code></td>
+<td>Inspect header, example rows and table dimensions</td>
+<td>Confirm grain/fields, row counts before calculation</td>
+<td>M01; RECALL</td>
+</tr>
+<tr>
+<td><code>frame.loc[condition, column]</code>, <code>==</code></td>
+<td>Filter rows and select a field by a true/false mask</td>
+<td>Isolate one product's <code>units</code></td>
+<td>M02; D03 filtering RECALL</td>
+</tr>
+<tr>
+<td><code>Series.sum()</code>, <code>*</code></td>
+<td>Add quantities; multiply count by unit price</td>
+<td>Product totals, per-sale revenue</td>
+<td>M02, M03; arithmetic RECALL</td>
+</tr>
+<tr>
+<td><code>for</code>, <code>iterrows()</code>, <code>list.append</code>, <code>pd.DataFrame</code></td>
+<td>Repeatedly construct a small summary</td>
+<td>Six product totals with yesterday's tools</td>
+<td>M02; loop documented, individual competence unverified</td>
+</tr>
+<tr>
+<td><code>sort_values()</code>, <code>reset_index(drop=True)</code></td>
+<td>Order rows and normalize row labels</td>
+<td>Stable reporting and ranking; IDs are not index labels</td>
+<td>M02 first, M04 in depth; sort RECALL/EXTEND</td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. Current-day method/argument sheet (in actual teaching order; deeper call notes in T1 M03–M05):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Method or operator</th>
+<th>What / why / how used</th>
+<th>Exact module / consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>.is_unique</code></td>
+<td>Boolean property checking key uniqueness; catch duplicate products/stores</td>
+<td>M01 before join; otherwise fan-out risk</td>
+</tr>
+<tr>
+<td><code>DataFrame.merge(right, on=..., how='left', validate='many_to_one', indicator=True)</code></td>
+<td>Attach one matching reference row to each event; keep events, forbid right-side duplicated matching keys, reveal unmatched</td>
+<td>M03 both product/store joins; default <code>how='inner'</code> could silently drop an unmatched event</td>
+</tr>
+<tr>
+<td><code>.drop(columns=['_merge'])</code></td>
+<td>Remove temporary match marker <strong>after</strong> verifying every row matched</td>
+<td>M03; earlier removal loses the diagnostic</td>
+</tr>
+<tr>
+<td><code>.notna().all()</code>, <code>assert</code>, <code>.nunique()</code></td>
+<td>Verify nonmissing revenue, hard-stop on false conditions, count distinct IDs</td>
+<td>M03, M04; without checks code may finish with false claims</td>
+</tr>
+<tr>
+<td><code>pd.concat([...], ignore_index=True)</code></td>
+<td>Make a temporary diagnostic table from sales plus one probe row</td>
+<td>M03 teacher probe only; not part of final totals</td>
+</tr>
+<tr>
+<td><code>.groupby([...], as_index=False).agg(name=('field','sum'))</code></td>
+<td>Turn many events into named per-bucket sums while keeping labels as columns</td>
+<td>M04; <code>count</code> would measure transactions rather than ₹</td>
+</tr>
+<tr>
+<td><code>.sort_values([...], ascending=[...]).drop_duplicates('region')</code></td>
+<td>Sort per-region high→low then keep deterministic first category</td>
+<td>M04; ascending revenue silently returns the least</td>
+</tr>
+<tr>
+<td><code>.pivot_table(index=..., columns=..., values=..., aggfunc='sum', fill_value=0)</code></td>
+<td>Format checked totals as region×category currency grid</td>
+<td>M05; <code>'mean'</code> would answer a different question</td>
+</tr>
+<tr>
+<td><code>.sum(axis=1)</code>, <code>.to_numpy().sum()</code></td>
+<td>Sum grid rows / reconcile all cells</td>
+<td>M05; <code>axis=0</code> would summarise categories across regions</td>
+</tr>
+<tr>
+<td><code>plt.subplots</code>, <code>.plot.bar</code>, <code>.set</code>, <code>fig.tight_layout</code>, <code>fig.savefig</code>, <code>plt.close</code></td>
+<td>Draw, label, save and close regional revenue chart</td>
+<td>M05; missing labels are misleading and unsaved plots are not deliverables</td>
+</tr>
+<tr>
+<td><code>.groupby</code> then <code>.sort_values</code> then <code>.drop_duplicates('team')</code></td>
+<td>Compute each player's all-match total, rank fairly, select one winner per team</td>
+<td>Sprint T2 after attempt, not a raw-innings maximum</td>
+</tr>
+</tbody>
+</table>
+<p><strong>IF TIME only, never substitute for required reasoning:</strong> preview a second plot palette, format currency typography or discuss more verbose alternatives to named aggregation. <strong>Deferred:</strong> cleaning/correcting bad values is Day 05; dashboard construction is Day 06. Reference-only: full six-case debugging lab, alternative handwritten lookup implementation and source-file exhaustive method inventories appear as coverage notes/teacher enrichment, not required 60-minute activities.</p>
+</div><div class="lesson-end"><button class="done-btn" type="button" data-complete="methods" aria-pressed="false">Mark complete <span aria-hidden="true">✓</span></button><a href="#top" class="back-top">Back to top ↗</a></div></section></div>
+     <section class="course-end"><div class="section-eyebrow">DAY 04 / END OF ROUTE</div><h2>Explain the proof,<br>not just the picture.</h2><p>Preserve event identity, validate lookup matches and reconcile every subtotal before trusting a report.</p><a class="primary-btn" href="#top">Return to beginning ↑</a></section>
+    </div>
+    <section id="tab-class" class="tab-pane" role="tabpanel" aria-labelledby="tab-btn-class" hidden><div class="unlock-shell" data-unlock="t1"><div class="lock-glyph">⌘</div><div class="section-eyebrow">T1 · SEPARATE TEACHER RELEASE</div><h2>The full retail class code.</h2><p>This code becomes available only after the M02 paper pain gate. It includes explanations, incremental M01–M05 modules and the complete runnable generator and analysis.</p><form class="unlock-form" data-tier="t1"><label class="checkline"><input type="checkbox" name="gate" required> We have traced sale → product → store and discussed duplicate/unmatched keys.</label><label for="pass-t1">Class-code password</label><div class="password-row"><input id="pass-t1" name="password" type="password" autocomplete="off" required placeholder="Teacher-provided password"><button type="submit">Unlock T1 →</button></div><p class="form-feedback" role="status" aria-live="polite"></p></form><div class="static-note">The offline student-only download does not contain protected code. Unlock requires the instructor's local teaching server.</div></div><div id="t1-content" class="protected-content" hidden></div></section>
+    <section id="tab-sprint" class="tab-pane" role="tabpanel" aria-labelledby="tab-btn-sprint" hidden><div class="unlock-shell" data-unlock="t2"><div class="lock-glyph">⌁</div><div class="section-eyebrow">T2 · INDEPENDENT WORK FIRST</div><h2>Now compare your IPL approach.</h2><p>Make an unaided attempt, validate all innings and player totals, then ask for the second, separate password. The first password does not unlock this answer.</p><form class="unlock-form" data-tier="t2"><label class="checkline"><input type="checkbox" name="gate" required> I made an independent IPL attempt before requesting the answer.</label><label for="pass-t2">IPL-solution password</label><div class="password-row"><input id="pass-t2" name="password" type="password" autocomplete="off" required placeholder="Teacher-provided second password"><button type="submit">Unlock T2 →</button></div><p class="form-feedback" role="status" aria-live="polite"></p></form><div class="static-note">Teacher-private bug answers and the OPD homework key are never included in either student tier.</div></div><div id="t2-content" class="protected-content" hidden></div></section>
+   </div>
+   <footer class="footer"><span>GRIET / DAY 04 / CONCEPT → TRANSFER</span><span>Content: GRIET_D04_One_Hour_Content_Master_v1.0.md · student-safe tiers</span></footer>
+  </main>
+ </div>
+</div>
+</body></html>

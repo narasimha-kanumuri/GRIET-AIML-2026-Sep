@@ -1,0 +1,1 @@
+GRIET Day 04 student-safe website. Extract all files then open index.html in a browser. T0 works offline; T1/T2 answers require the separate instructor teaching server and teacher permission. Never distribute the seven-section master.
