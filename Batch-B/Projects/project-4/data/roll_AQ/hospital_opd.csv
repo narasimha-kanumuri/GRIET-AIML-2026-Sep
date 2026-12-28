@@ -1,0 +1,97 @@
+VisitID,Department,Slot,FeeINR
+V0001,Cardiology,Morning,900
+V0002,General Medicine,Morning,350
+V0003,Dermatology,Evening,500
+V0004,Cardiology,Evening,850
+V0005,Cardiology,Morning,800
+V0006,Dermatology,Morning,600
+V0007,Cardiology,Evening,800
+V0008,Orthopaedics,Morning,700
+V0009,General Medicine,Morning,350
+V0010,Orthopaedics,Afternoon,700
+V0011,Dermatology,Morning,550
+V0012,Cardiology,Morning,850
+V0013,Cardiology,Afternoon,850
+V0014,General Medicine,Morning,450
+V0015,Orthopaedics,Evening,650
+V0016,Orthopaedics,Morning,750
+V0017,General Medicine,Evening,450
+V0018,General Medicine,Evening,350
+V0019,Cardiology,Morning,900
+V0020,Dermatology,Afternoon,500
+V0021,Dermatology,Morning,550
+V0022,General Medicine,Afternoon,450
+V0023,General Medicine,Morning,400
+V0024,General Medicine,Morning,450
+V0025,General Medicine,Evening,450
+V0026,Cardiology,Evening,900
+V0027,Dermatology,Evening,600
+V0028,Dermatology,Morning,550
+V0029,Orthopaedics,Afternoon,750
+V0030,Dermatology,Evening,550
+V0031,Cardiology,Morning,800
+V0032,General Medicine,Afternoon,400
+V0033,Cardiology,Morning,900
+V0034,General Medicine,Morning,450
+V0035,Orthopaedics,Afternoon,750
+V0036,Orthopaedics,Morning,700
+V0037,Dermatology,Morning,600
+V0038,General Medicine,Evening,450
+V0039,Orthopaedics,Evening,700
+V0040,General Medicine,Morning,350
+V0041,Orthopaedics,Morning,650
+V0042,Cardiology,Morning,900
+V0043,Dermatology,Evening,550
+V0044,Cardiology,Afternoon,850
+V0045,Orthopaedics,Evening,700
+V0046,Cardiology,Evening,900
+V0047,Cardiology,Evening,900
+V0048,General Medicine,Evening,400
+V0049,Cardiology,Afternoon,850
+V0050,Dermatology,Afternoon,500
+V0051,General Medicine,Evening,350
+V0052,Cardiology,Evening,850
+V0053,Dermatology,Morning,550
+V0054,Dermatology,Evening,600
+V0055,Cardiology,Evening,850
+V0056,Orthopaedics,Morning,650
+V0057,General Medicine,Afternoon,350
+V0058,Cardiology,Morning,900
+V0059,Cardiology,Morning,900
+V0060,Orthopaedics,Morning,750
+V0061,Dermatology,Morning,600
+V0062,Orthopaedics,Evening,650
+V0063,General Medicine,Evening,450
+V0064,Orthopaedics,Morning,750
+V0065,Dermatology,Evening,550
+V0066,Orthopaedics,Evening,750
+V0067,General Medicine,Afternoon,450
+V0068,Orthopaedics,Morning,650
+V0069,Dermatology,Morning,550
+V0070,Cardiology,Evening,900
+V0071,Dermatology,Evening,500
+V0072,Cardiology,Morning,900
+V0073,Cardiology,Morning,800
+V0074,Cardiology,Afternoon,800
+V0075,Dermatology,Afternoon,600
+V0076,Orthopaedics,Morning,750
+V0077,Dermatology,Evening,600
+V0078,Orthopaedics,Morning,700
+V0079,Orthopaedics,Morning,650
+V0080,Cardiology,Evening,850
+V0081,General Medicine,Afternoon,400
+V0082,Orthopaedics,Evening,650
+V0083,Cardiology,Morning,850
+V0084,General Medicine,Morning,350
+V0085,Dermatology,Morning,600
+V0086,Orthopaedics,Morning,700
+V0087,Dermatology,Afternoon,550
+V0088,Dermatology,Morning,550
+V0089,Cardiology,Morning,900
+V0090,Cardiology,Morning,800
+V0091,Dermatology,Afternoon,550
+V0092,Orthopaedics,Morning,700
+V0093,Cardiology,Morning,850
+V0094,Cardiology,Afternoon,850
+V0095,Orthopaedics,Afternoon,700
+V0096,Orthopaedics,Morning,650
