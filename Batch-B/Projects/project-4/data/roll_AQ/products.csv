@@ -1,0 +1,7 @@
+product_id,product_name,category,unit_price
+P01,Rice,Essentials,60
+P02,Tea,Essentials,90
+P03,Biscuits,Snacks,120
+P04,Juice,Snacks,160
+P05,Lamp,Home,240
+P06,Mat,Home,300
