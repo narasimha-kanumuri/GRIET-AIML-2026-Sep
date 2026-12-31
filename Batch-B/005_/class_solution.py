@@ -29,7 +29,7 @@ def make_retail(roll):
         elif i == 56: q = '90'
         elif i in (16,30,57): q = ' ' + q + ' '
         rows.append([f'T{i+1:03}', f'P{(i%6)+1:02}', f'S{((i//3)%4)+1:02}', q])
-    raw = rows + [rows[i].copy() for i in (17,35,53)]
+    raw = rows + [rows[i].copy() for i in (17,35,53)] 
     rng.shuffle(raw)
     for name,columns,values in [
         ('products',['product_id','category','unit_price_inr'],products),
@@ -47,22 +47,29 @@ def baseline(folder):
     original=pd.read_csv(folder/'retail_raw.csv', dtype=str, keep_default_na=False)
     products=pd.read_csv(folder/'products.csv')
     stores=pd.read_csv(folder/'stores.csv')
+
     ids=[f'T{i+1:03}' for i in range(12)]
     first=original.loc[original.transaction_id.isin(ids)].copy()
-    first['qty']=first.qty_text.astype(int)
+    first['qty']=first.qty_text.astype(int) 
     first=first.merge(products,on='product_id',validate='many_to_one')
     first=first.merge(stores,on='store_id',validate='many_to_one')
     first['revenue_inr']=first.qty*first.unit_price_inr
+
     assert len(first)==12 and first.transaction_id.is_unique
+
     by_region=first.groupby('region').revenue_inr.sum()
+
     assert by_region.sum()==first.revenue_inr.sum()
+
     return first,by_region
 
 # M03 — A policy for copies, unknowns and suspicious but unproven extremes.
 def classify_sales(folder):
     raw=pd.read_csv(folder/'retail_raw.csv')
+
     for _,same_id in raw.groupby('transaction_id'):
         assert len(same_id.drop_duplicates())==1, 'Conflicting same-ID payload: stop!'
+
     duplicate=raw.duplicated('transaction_id', keep='first')
     unique=raw.loc[~duplicate].copy()
     unique['qty']=pd.to_numeric(unique.qty_text.astype('string').str.strip(), errors='coerce')
@@ -72,16 +79,21 @@ def classify_sales(folder):
     unique['audit_note']=pd.Series(pd.NA,index=unique.index,dtype='string')
     unique.loc[unknown,'audit_note']='quantity unknown; seek receipt'
     unique['audit_note']=unique.audit_note.fillna('numeric candidate; check extreme')
+
     q1=known.qty.quantile(.25)
     q3=known.qty.quantile(.75)
+
     iqr=q3-q1
     lower=q1-1.5*iqr
     upper=q3+1.5*iqr
+
     flagged=known.qty.lt(lower) | known.qty.gt(upper)
     held=known.loc[flagged].copy()
     accepted=known.loc[~flagged].copy()
+
     assert len(raw)==len(unique)+int(duplicate.sum())
     assert len(unique)==int(unknown.sum())+len(held)+len(accepted)
+
     return dict(raw=raw,unique=unique,duplicate=duplicate,unknown=unknown,
                 held=held,accepted=accepted,lower=lower,upper=upper)
 
@@ -89,18 +101,24 @@ def classify_sales(folder):
 def accepted_report(folder,audit):
     products=pd.read_csv(folder/'products.csv')
     stores=pd.read_csv(folder/'stores.csv')
+
     assert products.product_id.is_unique and stores.store_id.is_unique
     accepted=audit['accepted']
     joined=accepted.merge(products,on='product_id',how='left',validate='many_to_one',indicator=True)
+
     assert joined['_merge'].eq('both').all()
     joined=joined.drop(columns='_merge').merge(stores,on='store_id',how='left',validate='many_to_one',indicator=True)
+
     assert joined['_merge'].eq('both').all()
     joined=joined.drop(columns='_merge')
+
     assert len(joined)==len(accepted) and joined.transaction_id.is_unique
     joined['revenue_inr']=joined.qty*joined.unit_price_inr
     summary=joined.groupby(['region','category'],as_index=False).agg(
         transactions=('transaction_id','count'),revenue_inr=('revenue_inr','sum'))
+    
     assert np.isclose(summary.revenue_inr.sum(),joined.revenue_inr.sum())
+
     return joined,summary
 
 # M05 — Visible evidence: labelled regional totals with a limitation.
